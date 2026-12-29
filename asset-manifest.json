@@ -1,14 +1,13 @@
 {
   "files": {
-    "main.css": "/drum-machine/static/css/main.5ce073e8.css",
-    "main.js": "/drum-machine/static/js/main.29554cf7.js",
-    "static/media/RussoOne-Regular.ttf": "/drum-machine/static/media/RussoOne-Regular.b2f5b287ccb8fd446eae.ttf",
+    "main.css": "/drum-machine/static/css/main.78f5b012.css",
+    "main.js": "/drum-machine/static/js/main.613a3600.js",
     "index.html": "/drum-machine/index.html",
-    "main.5ce073e8.css.map": "/drum-machine/static/css/main.5ce073e8.css.map",
-    "main.29554cf7.js.map": "/drum-machine/static/js/main.29554cf7.js.map"
+    "main.78f5b012.css.map": "/drum-machine/static/css/main.78f5b012.css.map",
+    "main.613a3600.js.map": "/drum-machine/static/js/main.613a3600.js.map"
   },
   "entrypoints": [
-    "static/css/main.5ce073e8.css",
-    "static/js/main.29554cf7.js"
+    "static/css/main.78f5b012.css",
+    "static/js/main.613a3600.js"
   ]
 }
